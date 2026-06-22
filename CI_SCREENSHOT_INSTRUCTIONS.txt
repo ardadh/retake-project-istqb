@@ -1,0 +1,5 @@
+After uploading this repository to GitHub:
+1. Go to the Actions tab.
+2. Open the latest workflow run named "Retake Project Tests".
+3. Wait until it is green/passing.
+4. Take a screenshot and replace the local verification image in the DOCX report if your teacher requires a real GitHub Actions screenshot.

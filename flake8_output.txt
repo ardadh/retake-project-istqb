@@ -1,0 +1,7 @@
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:35:80: E501 line too long (82 > 79 characters)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:77:5: F811 redefinition of unused 'sys' from line 1
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:80:5: F811 redefinition of unused 'Console' from line 10
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:87:80: E501 line too long (86 > 79 characters)
+2     E501 line too long (82 > 79 characters)
+2     F811 redefinition of unused 'sys' from line 1
+4

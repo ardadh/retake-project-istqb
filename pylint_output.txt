@@ -1,0 +1,14 @@
+************* Module rich.emoji
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:20:0: C0115: Missing class docstring (missing-class-docstring)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:40:8: W0621: Redefining name 'EMOJI' from outer scope (line 84) (redefined-outer-name)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:40:8: C0415: Import outside toplevel (_emoji_codes.EMOJI) (import-outside-toplevel)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:48:12: W0707: Consider explicitly re-raising using 'except KeyError as exc' and 'raise NoEmoji(f'No emoji called {name!r}') from exc' (raise-missing-from)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:71:14: W0621: Redefining name 'console' from outer scope (line 82) (redefined-outer-name)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:71:34: W0613: Unused argument 'options' (unused-argument)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:77:4: W0404: Reimport 'sys' (imported line 1) (reimported)
+/opt/pyvenv/lib/python3.13/site-packages/rich/emoji.py:77:4: C0412: Imports from package sys are not grouped (ungrouped-imports)
+
+------------------------------------------------------------------
+Your code has been rated at 7.86/10 (previous run: 7.86/10, +0.00)
+
